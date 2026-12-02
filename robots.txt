@@ -1,0 +1,6 @@
+# Everything on this site is public and may be crawled, including by AI assistants
+# (GPTBot, ClaudeBot, PerplexityBot, Google-Extended and others).
+User-agent: *
+Allow: /
+
+Sitemap: https://nandhan.netlify.app/sitemap.xml

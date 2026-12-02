@@ -1,0 +1,48 @@
+# Nandhan Varma Somalaraju
+
+> Data and GenAI engineer at Tata Consultancy Services (TCS) in Hyderabad, India. Since October 2023 he has worked as an AWS Cloud Developer (Data & GenAI) for an investment-management client, building data pipelines into Snowflake, serverless platform services on AWS Lambda and Step Functions, and LLM applications on Amazon Bedrock. Open to data and GenAI engineering roles.
+
+- Website: https://nandhan.netlify.app/
+- Email: nandhansomalaraju@gmail.com
+- LinkedIn: https://www.linkedin.com/in/nandhan-varma-somalaraju/
+- GitHub: https://github.com/Nandhan-Varma
+- Location: Hyderabad, India
+
+## Work at TCS (Oct 2023 – present)
+
+- Polars-based AWS Glue pipelines that load 14 tables from Salesforce, Oracle, Redshift and S3 into Snowflake with watermark-based incremental loads, powering a live Client Tearsheet for relationship managers.
+- 6 config-driven AWS Glue ETL jobs (Python, SQL, CloudFormation) loading 12+ datasets, including SCD Type 2 pipelines on Apache Iceberg tables in Athena, later moved to PostgreSQL.
+- The access-request flow for Enterprise Data Lake 2.0 (pre-production): replaces broad s3:* access with owner-approved, prefix-level S3 Access Grants, using the ServiceNow REST API and Lambdas orchestrated by Step Functions.
+- A shared AWS Lambda layer (ServiceNow, Harness and Collibra REST clients, Secrets Manager access, logging) reused by about 10 Lambdas.
+- Built solo: an LLM-based synthetic test-data generator (Amazon Bedrock with Claude, Faker, Glue, Lambda, SQS, DynamoDB) that preserves referential integrity across tables.
+- Serverless backend APIs (API Gateway, Lambda, DynamoDB) for AI Hub, an internal GenAI portal on Amazon Bedrock in active use, with multi-model chat, persistent history and document Q&A.
+- A natural-language-to-SQL prototype (Streamlit, Amazon Bedrock) over Athena and PostgreSQL that self-corrects failed SQL by feeding errors back to the model.
+- Ingestion of knowledge-base content from the KnowledgeOwl REST API into Amazon S3 for a customer-support chatbot pilot.
+
+## Side projects
+
+- [ScamCheck](https://scam-check.up.railway.app): a free scam checker for Indian users. Accepts text, screenshots, PDFs, audio and video in 3 languages; scores 14 risk questions in one Gemini Decisions API call. Python, FastAPI, Railway. Source: https://github.com/Nandhan-Varma/scam-check
+- [AI Research Crew](https://github.com/Nandhan-Varma/research-agents-crew): a four-agent CrewAI pipeline (researcher, analyst, writer, verifier) that drafts a cited report and verifies each claim against its source. Python, Tavily, Pydantic.
+- [IEEE conference paper](https://ieeexplore.ieee.org/document/10127464) (co-author): explainable chest X-ray classification with a CNN and Grad-CAM.
+
+## Skills
+
+- AWS: Glue, Athena, S3, Lambda, Step Functions, EventBridge, API Gateway, DynamoDB, SQS, IAM, Secrets Manager, CloudWatch, CloudFormation
+- Data: Snowflake, Redshift, PostgreSQL, Oracle, Apache Iceberg, Salesforce Bulk API and SOQL, Polars, Pandas, incremental (watermark) loads, SCD Type 2
+- GenAI: Amazon Bedrock (Claude), RAG, text-to-SQL, multi-agent systems (CrewAI), LangChain, LlamaIndex, Gemini Decisions API, Streamlit
+- Languages and delivery: Python, SQL, FastAPI, REST APIs, Git, Tekton, Argo CD (GitOps), Harness
+
+## Certifications and awards
+
+- AWS Certified AI Practitioner (November 2024): https://bit.ly/aws_certification_practitioner
+- Google Cloud Skill Badge, Deploy an Agent with Agent Development Kit (ADK): https://bit.ly/google_adk
+- Star Performer at Tata Consultancy Services, received twice: https://bit.ly/tcs_star_performer
+- TCS CodeVita Season 10, World Rank 1276; hired by TCS through CodeVita: https://bit.ly/nandhan_tcs_codevita
+
+## Education and competitive programming
+
+- B.Tech in Computer Science, Institute of Aeronautical Engineering (IARE), Hyderabad, 2019–2023, CGPA 8.18/10
+- LeetCode: 400+ problems solved (https://leetcode.com/u/nandhan11/)
+- HackerRank: 5 stars in Python and Problem Solving (https://www.hackerrank.com/profile/nandhanvarma)
+- CodeChef: 2 stars, max rating 1568 (https://www.codechef.com/users/nandhan_8374)
+- Codeforces: max rating 851 (https://codeforces.com/profile/Nandhan_8374)
